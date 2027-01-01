@@ -212,3 +212,8 @@ Nothing is deployed today. That document is the procedure, not a record.
 
 Apache-2.0 (code) · CC BY 4.0 (specification and docs) · Built by
 [Brianna Baynard](https://github.com/thankcheeses)
+
+
+## 2027 regulatory updates
+
+[2027 AI law implications — product-design and evidence-planning reference; no production deployments claimed.](https://github.com/NHID-Clinical/NHID-Clinical-SaaS/blob/main/docs/compliance/2027-ai-law-implications.md)
