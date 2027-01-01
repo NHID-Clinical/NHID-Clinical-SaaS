@@ -170,5 +170,9 @@ overrides:
   "fast-uri": "^3.1.9"
   "follow-redirects": "^1.16.2"
   "qs": "^6.16.1"
-  "dompurify": "^3.4.17"
+  "dompurify": "3.5.0"
   "katex": "^0.18.2"
+  # Patched floors for 2027-01-01 production dependency audit.
+  "mysql2": "3.25.0"
+  "parse5": "8.1.1"
+  "es-toolkit": "1.53.1"
